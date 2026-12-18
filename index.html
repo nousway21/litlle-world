@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff3f7">
+  <title>Little World ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Little World bosh sahifa"><span class="brand-mark">♡</span><span>little world</span></a>
+    <div class="top-actions">
+      <span class="tiny-note">a little place made for you</span>
+      <button class="sound-toggle" id="soundToggle" aria-label="Ovoz effektlari">♫ <span>Ovoz: o‘chiq</span></button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="sparkle">✦</span> JUST FOR YOU <span class="sparkle">✦</span></div>
+        <h1>Bugun zerikishga<br><em>ruxsat yo‘q!</em></h1>
+        <p class="hero-text">Bu kichkina dunyoda sizni kulgu, shirin topshiriqlar va yoqimli kutilmagan sovg‘alar kutmoqda.</p>
+        <a class="primary-btn" href="#games">O‘yinlarni ko‘rish <span>↘</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-heart">♡</div>
+        <span class="float f1">✦</span><span class="float f2">♡</span><span class="float f3">✧</span>
+        <div class="art-caption">made with<br><b>a little love</b></div>
+      </div>
+    </section>
+
+    <section class="stats-panel" aria-label="O‘yin natijalari">
+      <div class="stat"><span class="stat-icon">⭐</span><div><strong id="totalStars">0</strong><small>Yulduzlar</small></div></div>
+      <div class="stat"><span class="stat-icon">🎮</span><div><strong id="completedGames">0/8</strong><small>Tugallangan o‘yinlar</small></div></div>
+      <div class="stat"><span class="stat-icon">🏆</span><div><strong id="totalScore">0</strong><small>Jami ball</small></div></div>
+      <button class="reset-btn" id="resetProgress" title="Natijalarni qayta boshlash">↻</button>
+    </section>
+
+    <section class="games-section" id="games">
+      <div class="section-heading">
+        <div><div class="eyebrow">CHOOSE YOUR FUN</div><h2>Qaysi birini sinab ko‘ramiz?</h2></div>
+        <p>O‘yin tanlang va kayfiyatni ko‘taring <span>♡</span></p>
+      </div>
+      <div class="game-grid" id="gameGrid">
+        <button class="game-card card-pink" data-game="memory"><span class="card-icon">🃏</span><span class="card-tag">DIQQAT</span><b>Xotiralar kartasi</b><small>Bir xil juftliklarni toping</small><span class="card-bottom">O‘ynash <i>↗</i></span></button>
+        <button class="game-card card-lilac" data-game="wheel"><span class="card-icon">🎡</span><span class="card-tag">OMAD</span><b>Omad g‘ildiragi</b><small>Bugun sizga nima nasib etar ekan?</small><span class="card-bottom">O‘ynash <i>↗</i></span></button>
+        <button class="game-card card-peach" data-game="hearts"><span class="card-icon">💗</span><span class="card-tag">CHAQQONLIK</span><b>Yurakchalarni tut!</b><small>20 soniyada ko‘proq yig‘ing</small><span class="card-bottom">O‘ynash <i>↗</i></span></button>
+        <button class="game-card card-blue" data-game="quiz"><span class="card-icon">💌</span><span class="card-tag">TANLOV</span><b>Qiziqarli savollar</b><small>Kayfiyatga mos javobni tanlang</small><span class="card-bottom">O‘ynash <i>↗</i></span></button>
+        <button class="game-card card-yellow" data-game="gift"><span class="card-icon">🎁</span><span class="card-tag">SYURPRIZ</span><b>Sirli sovg‘a</b><small>Qaysi qutida nima bor?</small><span class="card-bottom">O‘ynash <i>↗</i></span></button>
+        <button class="game-card card-mint" data-game="reaction"><span class="card-icon">⚡</span><span class="card-tag">REAKSIYA</span><b>Tezkor barmoqlar</b><small>Yurakchalarni imkon qadar tez bosing</small><span class="card-bottom">O‘ynash <i>↗</i></span></button>
+        <button class="game-card card-lilac" data-game="difference"><span class="card-icon">🔍</span><span class="card-tag">SINCHКOVLIK</span><b>Farqni toping</b><small>Ikki qatordagi belgilar farqini toping</small><span class="card-bottom">O‘ynash <i>↗</i></span></button>
+        <button class="game-card card-pink" data-game="maze"><span class="card-icon">🌀</span><span class="card-tag">SARGUZASHT</span><b>Yurakcha labirinti</b><small>Yurakchani manzilga olib boring</small><span class="card-bottom">O‘ynash <i>↗</i></span></button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-heart">♡</div>
+      <h2>Borligingizning o‘zi bir baxt.</h2>
+      <p>Hayotimda borligingiz, kunlarimga quvonch va tabassum olib kirganingiz uchun rahmat. Har doim shunday qadrli bo‘lib qoling.</p>
+      <p>Iloji bo'lsa 50,000 berib turing chunki juda kerak karta raqamim bor 😁 <br>ilxoq bolmang yaxshi yo'lga ishlataman.</p>
+      <span>JUST FOR YOU · WITH LOVE</span>
+    </footer>
+  </main>
+
+  <div class="modal-backdrop" id="gameModal" aria-hidden="true">
+    <section class="game-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close-modal" id="closeModal" aria-label="Yopish">×</button>
+      <div class="modal-eyebrow" id="modalEyebrow">LET'S PLAY</div>
+      <h2 id="modalTitle">O‘yin nomi</h2>
+      <p class="modal-description" id="modalDescription"></p>
+      <div class="game-area" id="gameArea"></div>
+      <div class="game-feedback" id="gameFeedback" aria-live="polite"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
